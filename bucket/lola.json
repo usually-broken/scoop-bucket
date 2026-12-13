@@ -1,16 +1,16 @@
 {
-    "version": "0.3.1",
+    "version": "0.3.2",
     "description": "Agent harness where everything is a plugin",
     "homepage": "https://github.com/usually-broken/Lola",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/usually-broken/Lola/releases/download/v0.3.1/lola_v0.3.1_windows_amd64.zip",
-            "hash": "1b84da74469b73d47176134e5ea115e807bcdeedfeb9bbd20e8367ccc4c5bfc2"
+            "url": "https://github.com/usually-broken/Lola/releases/download/v0.3.2/lola_v0.3.2_windows_amd64.zip",
+            "hash": "9949956e02a677fad1862d9a205e43ac544ea9e7e3179f74276b55a2641887b4"
         },
         "arm64": {
-            "url": "https://github.com/usually-broken/Lola/releases/download/v0.3.1/lola_v0.3.1_windows_arm64.zip",
-            "hash": "1c5b46b3b7ac9e5f790bbf5d0877ef0e49811d45a6376fa504b6155801f0b626"
+            "url": "https://github.com/usually-broken/Lola/releases/download/v0.3.2/lola_v0.3.2_windows_arm64.zip",
+            "hash": "83e3add0ae2765f9098792067ce4f902d9251ed4bf7e91daa9e85c8c2be8a9bd"
         }
     },
     "bin": "lola.exe",
